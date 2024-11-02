@@ -7,7 +7,7 @@ All melting schematics have <br />
 ![image](https://github.com/user-attachments/assets/54b32b42-7cfc-4271-b652-0f29d70dc39c)
 
 For general usage, only the death detector (A) & two config processors (D, E) need to be tweaked. <br />
-Attach A to the building you want to sense, and put in toe correct data into D & E
+Attach A to the building you want to sense, and set the config of D & E
 
 ## Hexagon config
 ![image](https://github.com/user-attachments/assets/3704bd73-19e1-4de8-8de1-55ec2d755242)
