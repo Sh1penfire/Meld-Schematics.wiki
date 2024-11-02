@@ -1,6 +1,6 @@
 # General notes
 All melting schematics have
--A building death detector [A]
+-A building death detector [A]\n
 -A hexagon melter [B]
 -A shape melter (type depends on the schematic) [C]
 -Configuration processors for both the hexagon and shape parts respectively [D, E]
